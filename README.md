@@ -1,8 +1,8 @@
-## Hi, I'm Mehreen 👋
+## Hi👋
 
 🎓 Cyber Security & Business student  
-💻 Interested in Cloud Technologies, Cyber Security, and AI  
-🌍 Based in Germany
+💻 Interested in Cyber Security (mainly forensics and information security)
+🌍 Currently based in Germany
 
 ## About Me
 
